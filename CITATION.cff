@@ -7,9 +7,9 @@ authors:
     given-names: "Caio Rosendo"
     affiliation: "IESB"
     orcid: "https://orcid.org/0009-0001-5451-7975"
-version: "1.0.0"
+version: "1.1.0"
 doi: "10.5281/zenodo.24373560"
-date-released: "2026-11-19"
+date-released: "2026-12-07"
 license: MIT
 repository-code: "https://github.com/caiorj2004/pdad_tipologia_cluster"
 abstract: "Código em Python, bases tratadas e saídas de todas as variantes de modelagem do TCC 'Tipologia dos Territórios Rurais do Distrito Federal: Uma Análise de Clustering Socioespacial com a PDAD Rural 2022' (IESB, Ciência de Dados e IA). Os microdados da PDAD Rural 2022 são do IPEDF e seguem os termos do instituto."

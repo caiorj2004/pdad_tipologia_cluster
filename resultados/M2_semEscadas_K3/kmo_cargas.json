@@ -1,0 +1,96 @@
+{
+ "D1": {
+  "variaveis": 8,
+  "KMO": 0.6959223410837944,
+  "KMO_min": 0.46831146121013717,
+  "var_KMO_min": "log_renda_media",
+  "bartlett_chi2": 109.86318654073246,
+  "gl": 28,
+  "p_bartlett": 1.2055421312571677e-11,
+  "componentes": [
+   {
+    "boot_media": 0.9666576225802477,
+    "boot_p5": 0.9156100056610149,
+    "boot_min": 0.787944774571797,
+    "sub_media": 0.98932515897364,
+    "sub_p5": 0.9706830668209698,
+    "sub_min": 0.9170455210395835,
+    "loo_min": 0.9916817563262059,
+    "loo_seg_min": "Riacho Fundo -- Características Urbanas"
+   }
+  ]
+ },
+ "D2": {
+  "variaveis": 4,
+  "KMO": 0.4744178238078796,
+  "KMO_min": 0.266779186934196,
+  "var_KMO_min": "tem_ctps",
+  "bartlett_chi2": 66.77791442104945,
+  "gl": 6,
+  "p_bartlett": 1.868681243600036e-12,
+  "componentes": [
+   {
+    "boot_media": 0.9735401749078204,
+    "boot_p5": 0.9084576425307392,
+    "boot_min": 0.683137167479831,
+    "sub_media": 0.9966782229415199,
+    "sub_p5": 0.9878879957824195,
+    "sub_min": 0.9576081402628787,
+    "loo_min": 0.9976468024371545,
+    "loo_seg_min": "Riacho Fundo -- Características Urbanas"
+   }
+  ]
+ },
+ "D3": {
+  "variaveis": 14,
+  "KMO": 0.6298034059040643,
+  "KMO_min": 0.22456966458421115,
+  "var_KMO_min": "agua_poco_cisterna",
+  "bartlett_chi2": 379.8469167267707,
+  "gl": 91,
+  "p_bartlett": 6.012928968952162e-37,
+  "componentes": [
+   {
+    "boot_media": 0.9849988968014773,
+    "boot_p5": 0.965590977216849,
+    "boot_min": 0.9484077442552445,
+    "sub_media": 0.988620180699528,
+    "sub_p5": 0.9641814239021048,
+    "sub_min": 0.8617167493044521,
+    "loo_min": 0.9945761091181615,
+    "loo_seg_min": "Samambaia -- Características Urbanas"
+   },
+   {
+    "boot_media": 0.9656717044193834,
+    "boot_p5": 0.9227905666182573,
+    "boot_min": 0.8682239750031872,
+    "sub_media": 0.9800582662724293,
+    "sub_p5": 0.9462433598686097,
+    "sub_min": 0.8502680855123268,
+    "loo_min": 0.9833903831145737,
+    "loo_seg_min": "Samambaia -- Características Urbanas"
+   }
+  ]
+ },
+ "D4": {
+  "variaveis": 4,
+  "KMO": 0.6361237839860223,
+  "KMO_min": 0.6122186660221028,
+  "var_KMO_min": "internet_domiciliar",
+  "bartlett_chi2": 136.32841214598432,
+  "gl": 6,
+  "p_bartlett": 5.963277405823025e-27,
+  "componentes": [
+   {
+    "boot_media": 0.9987440734568799,
+    "boot_p5": 0.9948201041563883,
+    "boot_min": 0.9910956171306201,
+    "sub_media": 0.9998293003686156,
+    "sub_p5": 0.9994481697016175,
+    "sub_min": 0.9970248671746252,
+    "loo_min": 0.9998230277331989,
+    "loo_seg_min": "Riacho Fundo II -- Assentamento/Agrovila"
+   }
+  ]
+ }
+}
