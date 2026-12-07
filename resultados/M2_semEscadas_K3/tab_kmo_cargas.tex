@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{Adequação das correlações à PCA e estabilidade das cargas, por dimensão (M2)}
+\label{tab:kmo_cargas}
+\small\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l c c c c c c}
+\hline
+\textbf{Componente} & \textbf{KMO} & \textbf{Bartlett $\chi^2$ (gl)} & \textbf{Menor KMO por variável} & \textbf{Congruência, \textit{bootstrap}} & \textbf{Congruência, subamostras} & \textbf{Mínimo sem um segmento} \\ \hline
+$D_1$ PC1 & 0,70 & 109,9 (28) & 0,47 & 0,967 [0,916] & 0,989 [0,971] & 0,992 \\
+$D_2$ PC1 & 0,47 & 66,8 (6) & 0,27 & 0,974 [0,908] & 0,997 [0,988] & 0,998 \\
+$D_3$ PC1 & 0,63 & 379,8 (91) & 0,22 & 0,985 [0,966] & 0,989 [0,964] & 0,995 \\
+$D_3$ PC2 & \multicolumn{3}{c}{(mesma matriz da dimensão)} & 0,966 [0,923] & 0,980 [0,946] & 0,983 \\
+$D_4$ PC1 & 0,64 & 136,3 (6) & 0,61 & 0,999 [0,995] & 1,000 [0,999] & 1,000 \\
+\hline
+\end{tabular}}
+\par\footnotesize Fonte: elaboração própria. Todos os testes de Bartlett têm $p<0{,}001$. Congruência: coeficiente de Tucker entre as cargas da referência e as da réplica, com média e, entre colchetes, o percentil 5 (200 réplicas do \textit{bootstrap} de domicílios e 1.000 subamostras de 80\% dos segmentos). Último valor: menor congruência quando cada um dos 49 segmentos é retirado por vez.
+\end{table}
